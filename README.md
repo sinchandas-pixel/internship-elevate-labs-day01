@@ -29,6 +29,7 @@ By building this project, you will understand:
 2. Open `index.html` in a web browser.
 3. Resize the browser or use DevTools to see the responsive behavior.
 4. Use **Live Server** in VS Code for live preview.
+5. click on this link to see the responsive website **https://zomatomini.netlify.app/** .
 
 ## Author
 SINCHAN DAS| 2025
